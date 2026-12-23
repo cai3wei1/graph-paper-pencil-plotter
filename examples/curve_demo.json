@@ -1,0 +1,15 @@
+{
+  "page": {"size": "A4", "orientation": "portrait", "margin_mm": 10, "gap_mm": 8},
+  "style": {"theme": "classic_orange", "seed": 20261223},
+  "panels": [
+    {
+      "title": "正弦曲线",
+      "grid": {"width_cm": 18, "height_cm": 26},
+      "x": {"min": 0, "max": 180, "label_every_cm": 2, "label": "x", "unit": "rad"},
+      "y": {"min": 0, "max": 26, "label_every_cm": 5, "label": "y", "unit": ""},
+      "series": [
+        {"type": "function", "expr": "13 + 8*sin(x/20)", "domain": [0, 180], "samples": 1000}
+      ]
+    }
+  ]
+}

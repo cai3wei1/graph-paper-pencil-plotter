@@ -1,0 +1,18 @@
+{
+  "page": {"size": "A4", "orientation": "portrait", "margin_mm": 10, "gap_mm": 8},
+  "layout": {"columns": 2, "rows": 2},
+  "style": {"theme": "classic_orange", "seed": 20261223},
+  "panels": [
+    {
+      "title": "测试图",
+      "grid": {"width_cm": 7, "height_cm": 8},
+      "rotate_deg": 90,
+      "plot_margin_cm": 0.5,
+      "x": {"min": 0, "max": 18, "label_every_cm": 2, "label": "x", "unit": ""},
+      "y": {"min": 0, "max": 7, "label_every_cm": 2, "label": "y", "unit": ""},
+      "series": [
+        {"type": "scatter", "points": [[0,1.0000],[1,1.3273],[2,1.6547],[3,1.9820],[4,2.3093],[5,2.6366],[6,2.9640],[7,3.2913],[8,3.6186],[9,3.9459],[10,4.2733],[11,4.6006],[12,4.9279],[13,5.2552],[14,5.5826]]}
+      ]
+    }
+  ]
+}
